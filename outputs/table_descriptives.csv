@@ -1,0 +1,6 @@
+variable,n_valid,n_missing,mean,median,variance,sd,iqr,min,max
+weekly_study_hours,99,1,21.52,21.4,20.66,4.55,5.1,8.9,31.3
+monthly_tech_spending_usd,99,1,75.07,69.51,1888.5,43.46,56.74,2.58,226.27
+gpa,99,1,3.27,3.24,0.15,0.39,0.54,2.36,4.0
+online_courses_completed,100,0,2.89,3.0,3.01,1.73,2.0,0.0,9.0
+monthly_coffee_spending_usd,100,0,44.93,45.26,133.81,11.57,15.9,20.02,76.59
